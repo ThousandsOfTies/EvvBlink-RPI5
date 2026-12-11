@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "blink-rpi5",
+  "components": {
+    "application": "sources/app",
+    "board": "sources/board",
+    "tools": "sources/tools"
+  },
+  "board_profile": "raspberry-pi-os-arm64",
+  "hardware": {
+    "connections": "hardware/connections.csv",
+    "gpio_device": "/dev/gpiochip0"
+  },
+  "evv": {
+    "validator": "build.py",
+    "target_build": "build.py",
+    "simulation_build": [
+      "build.py",
+      "verify"
+    ],
+    "simulator": {
+      "run": [
+        "simulate.py"
+      ],
+      "health_url": "http://127.0.0.1:8791/api/state",
+      "test": [
+        "simulate.py",
+        "test"
+      ]
+    }
+  }
+}

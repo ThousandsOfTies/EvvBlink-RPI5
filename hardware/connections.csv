@@ -1,0 +1,6 @@
+source,source_pin,target,target_pin,signal
+button,1.l,board,11,button
+button,2.r,board,GND,ground
+board,12,r1,2,led
+r1,1,led,A,led
+led,C,board,GND,ground
