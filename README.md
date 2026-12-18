@@ -6,9 +6,9 @@ Product が持つのは配線 CSV、Linux の起動口、WebPanel の接続で�
 
 | 役割 | この Product で使う場所 |
 | --- | --- |
-| 点滅、デバウンス、長押しの扱い | `sources/app` |
-| Raspberry Pi OS ARM64、RP1 の GPIO・物理ピン対応 | `sources/board` |
-| Web Bridge と共通ブラウザー部品 | `sources/tools` |
+| 点滅、デバウンス、長押しの扱い | `repos/app` |
+| Raspberry Pi OS ARM64、RP1 の GPIO・物理ピン対応 | `repos/board` |
+| Web Bridge と共通ブラウザー部品 | `repos/tools` |
 | ボタンとLEDの結線、起動、パネルの割当 | `hardware/connections.csv`、`src/main.cpp`、`panel/` |
 
 ## WSLでビルドして検証する

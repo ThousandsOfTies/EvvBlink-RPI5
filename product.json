@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "blink-rpi5",
   "components": {
-    "application": "sources/app",
-    "board": "sources/board",
-    "tools": "sources/tools"
+    "application": "repos/app",
+    "board": "repos/board",
+    "tools": "repos/tools"
   },
   "board_profile": "raspberry-pi-os-arm64",
   "hardware": {
